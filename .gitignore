@@ -1,0 +1,5 @@
+venv estudo/
+__pycache__/
+*.pyc
+.vscode/
+.env/

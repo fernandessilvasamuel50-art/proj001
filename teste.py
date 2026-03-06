@@ -1,0 +1,1 @@
+print("Configuração funcionando!")
